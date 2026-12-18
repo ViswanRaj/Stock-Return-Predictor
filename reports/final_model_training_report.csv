@@ -1,0 +1,9 @@
+Symbol,Model,Training_Rows,Number_of_Features,Target,Parameters,Model_Path,Status
+AAPL,Random Forest,480,12,Next_Period_Return,"{""n_estimators"": 300, ""min_samples_split"": 20, ""min_samples_leaf"": 2, ""max_features"": 0.7, ""max_depth"": 3}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\AAPL_model.joblib,Success
+MSFT,Ridge,480,12,Next_Period_Return,"{""alpha"": 100.0}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\MSFT_model.joblib,Success
+NVDA,Random Forest,480,12,Next_Period_Return,"{""n_estimators"": 500, ""min_samples_split"": 5, ""min_samples_leaf"": 8, ""max_features"": 1.0, ""max_depth"": 3}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\NVDA_model.joblib,Success
+BTC_USD,Ridge,480,12,Next_Period_Return,"{""alpha"": 100.0}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\BTC_USD_model.joblib,Success
+ETH_USD,Ridge,480,12,Next_Period_Return,"{""alpha"": 100.0}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\ETH_USD_model.joblib,Success
+EUR_USD,Ridge,479,12,Next_Period_Return,"{""alpha"": 100.0}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\EUR_USD_model.joblib,Success
+GBP_USD,Ridge,479,12,Next_Period_Return,"{""alpha"": 100.0}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\GBP_USD_model.joblib,Success
+XAU_USD,Ridge,479,12,Next_Period_Return,"{""alpha"": 100.0}",C:\Users\VISWAN RAJ\Desktop\Stock Return Predictor\models\XAU_USD_model.joblib,Success

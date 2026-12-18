@@ -1,0 +1,33 @@
+Symbol,Model,Best_Parameters,MAE,RMSE,Directional_Accuracy,CV_MAE
+AAPL,Zero-return baseline,None,0.012422036365661637,0.01751995674550314,,
+AAPL,Ridge,{'model__alpha': 100.0},0.012297094129041883,0.017421331494325905,53.125,0.012441737390502361
+AAPL,Random Forest,"{'model__n_estimators': 300, 'model__min_samples_split': 20, 'model__min_samples_leaf': 2, 'model__max_features': 0.7, 'model__max_depth': 3}",0.012224282821589985,0.017535964554454705,54.166666666666664,0.012381218922914529
+AAPL,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.012320273643055303,0.017447409016455126,56.25,0.012314355612991417
+MSFT,Zero-return baseline,None,0.015525484062652091,0.023574990767223882,,
+MSFT,Ridge,{'model__alpha': 100.0},0.015948241359403793,0.024021488134427556,50.0,0.011709677844506994
+MSFT,Random Forest,"{'model__n_estimators': 300, 'model__min_samples_split': 20, 'model__min_samples_leaf': 4, 'model__max_features': 0.7, 'model__max_depth': 3}",0.01601396320137873,0.024038040017576874,47.91666666666667,0.011801451219182012
+MSFT,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.015713557383816853,0.0236345427391053,47.91666666666667,0.011631286222858727
+NVDA,Zero-return baseline,None,0.018263194215158485,0.023143864920370807,,
+NVDA,Ridge,{'model__alpha': 100.0},0.017900389447303253,0.02254549317311752,51.041666666666664,0.019487756188612156
+NVDA,Random Forest,"{'model__n_estimators': 500, 'model__min_samples_split': 5, 'model__min_samples_leaf': 8, 'model__max_features': 1.0, 'model__max_depth': 3}",0.018449227768802225,0.023118518594126464,44.79166666666667,0.019633972764686248
+NVDA,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.01825319086532737,0.023068195532139693,52.083333333333336,0.019345062294118327
+BTC_USD,Zero-return baseline,None,0.01274255982890366,0.019853807670692992,,
+BTC_USD,Ridge,{'model__alpha': 100.0},0.012956508820198132,0.02038101169013383,48.95833333333333,0.016621342217141562
+BTC_USD,Random Forest,"{'model__n_estimators': 300, 'model__min_samples_split': 20, 'model__min_samples_leaf': 2, 'model__max_features': 0.7, 'model__max_depth': 3}",0.012932985337821069,0.020225702670432593,46.875,0.016659758501460138
+BTC_USD,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.012887072337209695,0.020081725139722065,47.91666666666667,0.016709637419431256
+ETH_USD,Zero-return baseline,None,0.016743618443108163,0.027778690434936193,,
+ETH_USD,Ridge,{'model__alpha': 100.0},0.017382883473221238,0.028398377674018174,46.875,0.024043629353119857
+ETH_USD,Random Forest,"{'model__n_estimators': 500, 'model__min_samples_split': 5, 'model__min_samples_leaf': 8, 'model__max_features': 1.0, 'model__max_depth': 3}",0.01751011286960615,0.028323201832802774,44.79166666666667,0.0244772952499969
+ETH_USD,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.016985722973398502,0.02790464416049265,50.0,0.024141275069294303
+EUR_USD,Zero-return baseline,None,0.0017272430313898246,0.0026083387283452374,,
+EUR_USD,Ridge,{'model__alpha': 100.0},0.0017560591027643898,0.002636815734205858,53.68421052631579,0.002261376885762327
+EUR_USD,Random Forest,"{'model__n_estimators': 300, 'model__min_samples_split': 20, 'model__min_samples_leaf': 4, 'model__max_features': 0.7, 'model__max_depth': 3}",0.0017450061067988895,0.002617372734043964,62.10526315789474,0.002350034405580062
+EUR_USD,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.0017243652016798925,0.002615684329032988,56.84210526315789,0.0022840420537626844
+GBP_USD,Zero-return baseline,None,0.001740490393038539,0.002557811177576503,,
+GBP_USD,Ridge,{'model__alpha': 100.0},0.001791801098325177,0.002600103747615843,53.125,0.0026109621526922877
+GBP_USD,Random Forest,"{'model__n_estimators': 300, 'model__min_samples_split': 20, 'model__min_samples_leaf': 4, 'model__max_features': 0.7, 'model__max_depth': 3}",0.001863474522880578,0.0026368302404900994,46.875,0.002684780017692564
+GBP_USD,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.0017699406673009437,0.0025862415950173583,45.83333333333333,0.0025811248025159545
+XAU_USD,Zero-return baseline,None,0.007970757331327337,0.012285055434983174,,
+XAU_USD,Ridge,{'model__alpha': 100.0},0.008147334569048656,0.012379137613126916,52.083333333333336,0.010393483355492871
+XAU_USD,Random Forest,"{'model__n_estimators': 500, 'model__min_samples_split': 5, 'model__min_samples_leaf': 8, 'model__max_features': 1.0, 'model__max_depth': 3}",0.008090214908112353,0.012412046859204589,57.291666666666664,0.010243784523089846
+XAU_USD,Gradient Boosting,"{'model__subsample': 1.0, 'model__n_estimators': 100, 'model__min_samples_leaf': 10, 'model__max_depth': 1, 'model__learning_rate': 0.01}",0.008092834029707494,0.012367892962231158,53.125,0.01007290521120808
